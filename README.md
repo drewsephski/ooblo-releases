@@ -1,13 +1,15 @@
 # Ooblo for Mac
 
-[Ooblo](https://ooblo.app/) puts dictated text at your cursor. The desktop app also supports meeting transcription and screenshot annotation.
+Dictate at your cursor, transcribe meetings and mark up screenshots with your voice.
 
-## Install
+**[Download Ooblo for Mac](https://ooblo.app/get/mac/)** · [SHA-256 checksum](https://ooblo.app/get/checksums/)
 
-1. On an Apple silicon Mac running macOS 15 or later, open [Releases](https://github.com/drewsephski/ooblo-releases/releases) and choose the DMG under Assets.
-2. Open the disk image, drag Ooblo into Applications and eject the image.
-3. Launch Ooblo from Applications. Choose a speech model and follow the permission prompts.
+Requires an Apple silicon Mac running macOS 15 or later.
 
-The source archives GitHub generates for this repository contain these instructions. The app is in the DMG. To verify a download, save the checksum file in the same folder and run `shasum -a 256 -c SHA256SUMS.txt` there.
+1. Open the disk image and drag Ooblo to Applications.
+2. Eject the disk image and open Ooblo from Applications.
+3. Choose a speech model and allow microphone and Accessibility access when prompted.
 
-For updates, quit Ooblo before replacing the copy in Applications. See the [setup guide](https://ooblo.app/mac/) and [privacy information](https://ooblo.app/privacy/).
+For updates, quit Ooblo before replacing the copy in Applications.
+
+[Setup guide](https://ooblo.app/mac/) · [Release notes](https://ooblo.app/changelog/) · [Privacy](https://ooblo.app/privacy/)
